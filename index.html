@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Currículo - Template Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            padding-top: 54px;
+            color: #495057;
+        }
+        @media (min-width: 992px) {
+            body {
+                padding-top: 0;
+                padding-left: 17rem;
+            }
+            #sideNav {
+                text-align: center;
+                position: fixed;
+                top: 0;
+                left: 0;
+                display: flex;
+                flex-direction: column;
+                width: 17rem;
+                height: 100vh;
+            }
+        }
+        .bg-primary-theme {
+            background-color: #bd5d38 !important;
+        }
+        .text-primary-theme {
+            color: #bd5d38 !important;
+        }
+        section.resume-section {
+            display: flex;
+            align-items: center;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+            max-width: 75rem;
+        }
+    </style>
+</head>
+<body id="page-top">
+
+    <!-- Navegação Lateral (Template Style) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-theme fixed-top" id="sideNav">
+        <a class="navbar-brand mx-auto" href="#page-top">
+            <span class="d-block d-lg-none">Seu Nome</span>
+            <span class="d-none d-lg-block">
+                <div class="rounded-circle bg-white text-dark d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 150px; height: 150px; font-size: 3rem; font-weight: bold; border: 8px solid rgba(255,255,255,0.2);">
+                    SN
+                </div>
+            </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav w-100 flex-column text-center">
+                <li class="nav-item"><a class="nav-link text-white py-2" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link text-white py-2" href="#experiencia">Experiência</a></li>
+                <li class="nav-item"><a class="nav-link text-white py-2" href="#educacao">Educação</a></li>
+                <li class="nav-item"><a class="nav-link text-white py-2" href="#habilidades">Habilidades</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Conteúdo do Template -->
+    <div class="container-fluid p-0">
+
+        <!-- Sobre -->
+        <section class="resume-section border-bottom" id="sobre">
+            <div class="px-3">
+                <h1 class="display-3 fw-bold text-uppercase">Seu <span class="text-primary-theme">Nome</span></h1>
+                <div class="lead mb-4">
+                    Sua Cidade - UF · (00) 99999-9999 · <a href="mailto:seu-email@email.com" class="text-primary-theme">seu-email@email.com</a>
+                </div>
+                <p class="lead mb-5">Bem-vindo ao meu currículo online adaptado. Sou um profissional focado em resultados, buscando constantemente evolução técnica e novos desafios práticos.</p>
+            </div>
+        </section>
+
+        <!-- Experiência -->
+        <section class="resume-section border-bottom" id="experiencia">
+            <div class="w-100 px-3">
+                <h2 class="mb-5 text-uppercase fw-bold">Experiência</h2>
+                
+                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                    <div class="flex-grow-1">
+                        <h3 class="h4 fw-bold">Desenvolvedor / Afiliado</h3>
+                        <div class="subheading text-muted mb-3">Sua Empresa ou Atuação Independente</div>
+                        <p>Responsável pelo desenvolvimento de páginas web, automação de links, estratégias de divulgação digital e gerenciamento de tráfego.</p>
+                    </div>
+                    <div class="text-md-end">
+                        <span class="text-primary-theme fw-semibold">Março 2025 - Presente</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Educação -->
+        <section class="resume-section border-bottom" id="educacao">
+            <div class="w-100 px-3">
+                <h2 class="mb-5 text-uppercase fw-bold">Educação</h2>
+                
+                <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                    <div class="flex-grow-1">
+                        <h3 class="h4 fw-bold">Instituição de Ensino Superior</h3>
+                        <div class="subheading text-muted mb-3">Tecnologia ou Curso Correlato</div>
+                        <div>Foco em desenvolvimento web, lógica e ferramentas modernas.</div>
+                    </div>
+                    <div class="text-md-end">
+                        <span class="text-primary-theme fw-semibold">Fevereiro 2024 - Em andamento</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section class="resume-section" id="habilidades">
+            <div class="w-100 px-3">
+                <h2 class="mb-5 text-uppercase fw-bold">Habilidades</h2>
+                <div class="subheading text-muted mb-3">Ferramentas & Fluxos de Trabalho</div>
+                <ul class="list-inline dev-icons mb-0 fs-5">
+                    <li class="list-inline-item">✔ Desenvolvimento Web Responsivo</li>
+                    <li class="list-inline-item">✔ Integração com Bootstrap</li>
+                    <li class="list-inline-item">✔ Otimização de Páginas Landings</li>
+                    <li class="list-inline-item">✔ Organização e Produtividade</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
